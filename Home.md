@@ -10,9 +10,9 @@ This wiki serves as the comprehensive guide and documentation for the Party Syne
 
 ## Quick Start
 
-    **Navigate**: Go to [Party Synergies Calculator](https://didix13.github.io/Party-Synergies-Calculator/).
-    **Calculate**: Select your party classes, and we will show what synergies you have.
-    **Advice**: Ask for recommandantions.
+* **Navigate**: Go to [Party Synergies Calculator](https://didix13.github.io/Party-Synergies-Calculator/).
+* **Calculate**: Select your party classes, and we will show what synergies you have.
+* **Advice**: Ask for recommandantions.
 
 # Features [WIP]
 
@@ -32,24 +32,25 @@ Briefly describe how the tool recommandes party synergies.
 
 Tips and Tricks
 
-    **Tip 1**: [Description]
-    **Tip 2**: [Description]
+1. **Tip 1**: [Description]
+2. **Tip 2**: [Description]
 
 # Contribution
 
 Interested in contributing to Party Synergies Calculator? Great!
 
-1.     **Fork & Clone**: Fork this repository and clone it to your local machine.
-2.     **Branch**: Create a new branch.
-3.     **Commit & Push**: Make your changes and push to GitHub.
-4.     **Pull Request**: Submit a pull request.
+1. **Fork & Clone**: Fork this repository and clone it to your local machine.
+2. **Branch**: Create a new branch.
+3. **Commit & Push**: Make your changes and push to GitHub.
+4. **Pull Request**: Submit a pull request.
 
 # Support and Feedback
 
 Have questions or need help?
 
-    **Issue Tracker**: Check out the [Issues][(https://chat.openai.com/c/link-to-issues](https://github.com/DIDIx13/Party-Synergies-Calculator/issues)) tab!
-    **Contact**: Reach us via discord : `didix`.
+**Issue Tracker**: Check out the [Issues][(https://chat.openai.com/c/link-to-issues](https://github.com/DIDIx13/Party-Synergies-Calculator/issues)) tab!
+
+**Contact**: Reach us via discord : `didix`.
 
 # License
 
