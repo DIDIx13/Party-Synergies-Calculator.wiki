@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the Party Synergies Calculator Wiki!
 
 This wiki serves as the comprehensive guide and documentation for the Party Synergies Calculator, a tool designed for [Lost Ark](https://www.playlostark.com/). Navigate through the pages to explore features, get started, and find usage tips.
